@@ -1,0 +1,5 @@
+﻿== 要合的组（1 组）==
+  19:17-20:30:35 aef2fa70：正本 2 条 / 账本 2 条，取 4 个不同版本（527/337/577/387 字）-> 合成 577 字
+备份：C:\Users\user\Documents\deepseek-harness\default-workspace\.dsh-switchman\backups\2026-11-06.md.20261107-030546.同键合成前.bak
+已写：C:\Users\user\Documents\deepseek-harness\default-workspace\记忆\轴\2026-11-06.md
+段数：33

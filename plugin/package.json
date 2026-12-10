@@ -1,0 +1,73 @@
+{
+	"name": "dsh-switchman",
+	"version": "1.8.1",
+	"description": "Autonomous Agent Teams doctrine for the four shipped DeepSeek Harness presets, plus language preferences, dispatch pools with model ranking, and context watermark control.",
+	"license": "MIT",
+	"keywords": [
+		"deepseek-harness",
+		"dsh",
+		"cordis",
+		"agent-teams",
+		"preset",
+		"orchestration",
+		"context-watermark"
+	],
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/mrzturn/dsh-switchman.git"
+	},
+	"homepage": "https://github.com/mrzturn/dsh-switchman#readme",
+	"bugs": {
+		"url": "https://github.com/mrzturn/dsh-switchman/issues"
+	},
+	"type": "module",
+	"main": "./index.js",
+	"icon": "./icon.svg",
+	"engines": {
+		"node": ">=24",
+		"dsh": ">=0.2.1-rc.1"
+	},
+	"exports": {
+		".": "./index.js",
+		"./client": "./client.js",
+		"./package.json": "./package.json",
+		"./locale/*.json": "./locale/*.json"
+	},
+	"files": [
+		"index.js",
+		"client.js",
+		"host/",
+		"skills/db-query/SKILL.md",
+		"skills/db-query/package.json",
+		"skills/db-query/package-lock.json",
+		"skills/db-query/scripts",
+		"skills/db-query/references",
+		"skills/git-commit-message/SKILL.md",
+		"skills/requirement-docs/SKILL.md",
+		"skills/requirement-docs/references",
+		"locale/",
+		"icon.svg",
+		"cordis.patch.yml"
+	],
+	"peerDependencies": {
+		"@deepseek-ai/schemastery": "^3.18.1"
+	},
+	"dsh": {
+		"manifestVersion": 1,
+		"bundle": {
+			"patch": "./cordis.patch.yml"
+		},
+		"client": {
+			"platform": "web",
+			"immediately": true,
+			"inject": [
+				"@deepseek-ai/dsh-client-locale",
+				"@deepseek-ai/dsh-client-ui-conversation",
+				"@deepseek-ai/dsh-client-ui-settings"
+			]
+		}
+	},
+	"devDependencies": {
+		"yaml": "^2.9.1"
+	}
+}
